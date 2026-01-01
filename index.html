@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satu Nama Dalam Doa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    background: #94A5A9;
+    color: #1e1e1e;
+    font-family: 'Libre Baskerville', serif;
+    overflow-x: hidden;
+}
+
+/* layar klik awal */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* garis coretan */
+.scribble {
+    position: absolute;
+    width: 260px;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: url("scribble.png") repeat-y center;
+    opacity: .5;
+}
+
+/* layout utama */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+    padding: 50px 25px;
+    gap: 40px;
+    align-items: center;
+}
+
+/* teks */
+.text {
+    flex: 2;
+    max-width: 620px;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.text h1 {
+    font-size: 23px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* kotak foto */
+.photo-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-box img {
+    width: 100%;
+    max-width: 260px;
+    border: 2px solid rgba(0,0,0,.5);
+    padding: 6px;
+    background: #fff;
+}
+
+/* mobile */
+@media(max-width: 768px){
+    .wrapper {
+        flex-direction: column;
+    }
+    .photo-box {
+        order: -1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<div class="overlay" onclick="mulai()">Ketuk layar untuk membuka</div>
+
+<div class="scribble"></div>
+
+<div class="wrapper">
+    <div class="text">
+        <h1>Satu nama yang kusebut dalam doa</h1>
+
+        <p>
+        Izinkan aku terus merapalkan doa-doa untuk kebahagiaanmu dalam setiap diamku.
+        Karena doa adalah satu-satunya cara aku merasa bisa dekat denganmu tanpa kau tahu.
+        </p>
+
+        <p>
+        Aku meminta kepada Sang Pemilik Semesta agar selalu menjagamu,
+        melindungimu, dan memberimu kebahagiaan yang berlimpah,
+        meski aku tak pernah menjadi alasannya.
+        </p>
+
+        <p>
+        Itulah bentuk kagum yang paling tulus —  
+        tak mengikat, tak membebani, hanya menjaga.
+        </p>
+    </div>
+
+    <div class="photo-box">
+        <img src="foto.jpg" alt="Foto">
+    </div>
+</div>
+
+<script>
+function mulai(){
+    document.getElementById("music").play();
+    document.querySelector(".overlay").style.display="none";
+}
+</script>
+
+</body>
+</html>
